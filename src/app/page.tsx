@@ -63,7 +63,7 @@ export default function Home() {
               College
             </h1>
             <p className="text-base sm:text-xl text-slate-300 max-w-2xl mx-auto leading-relaxed mb-10">
-              Website for college.
+              College website.
             </p>
             <div className="flex flex-wrap items-center justify-center gap-4">
               <a
@@ -115,7 +115,7 @@ export default function Home() {
           <div className="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 items-start">
             <div>
               <h2 className="text-2xl sm:text-3xl font-bold text-white mb-4">About College</h2>
-              <p className="text-slate-300 leading-relaxed">Website for college.</p>
+              <p className="text-slate-300 leading-relaxed">College website.</p>
             </div>
             <ul className="space-y-3">
               {TAKEAWAYS.map((point: string, i: number) => (
